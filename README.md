@@ -58,3 +58,11 @@ Keep unapproved findings in a separate private workspace, not a public draft PR.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a public contribution.
 No existing repositories or notes have been migrated into this initial version.
+
+## Incident triage worksheet
+
+- Record the alert source, time in UTC, affected asset, and the reason the alert fired.
+- Preserve the original event reference. Record facts, hypotheses, and unanswered questions separately.
+- Build a timeline from trusted sources and document any clock offsets.
+- For each containment action, record its owner, approval, expected impact, and rollback.
+- Close with the outcome, evidence reviewed, and one follow-up detection or prevention improvement.
